@@ -1,0 +1,24 @@
+ table name:
+        custom_cms_db
+
+sql code in php my admin:
+                            
+
+CREATE TABLE complaints (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100),
+    subject VARCHAR(255) NOT NULL,
+    message TEXT NOT NULL,
+    submitted_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+
+index 
+
+http://localhost/complaint-system/index.php
+
+
+view complains
+
+http://localhost/complaint-system/view_complaints.php
